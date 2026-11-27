@@ -1,5 +1,33 @@
 #include<iostream>
 #include<String>
 using namepspace std;
+void registrarProducto(string& nombre,string& marca, int& cantitad)
+    do {
+    cout<<"Ingrese el nombre del producto(minimo 3 caracteres):";
+    getline(cin,nombre);
+    if(nombre.empty(),nombre.length()<3) {
+        cout<<"Error: El nombre nopude estar vacio y tener que tener al menos 3 caracteres";
+       }
+    } while (nombre.empty(),nombre.length()<3);
+    
+    do {
+        cout<<"Ingrese la marcadel producto(minio 3 caracteres)";
+        getline(cin, marca);
+        
+        if(marca.empty(),marca.length()<3) {
+            cout<<"Error:la marcano puede estar vacia y debe tener al menos 3 caracteres";
+        }
+    } while(marca.empty(),marca.length()<3);
+    
+    do {
+        cout<<"Ingrese la cantitad disponible:";
+        cin>>cantitad;
+        
+        if(cin.fail(), cantitad<0) {
+           cin.clear(); 
+        }
+    }
 
-int main ()
+int main () {
+    
+}
