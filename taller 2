@@ -1,12 +1,64 @@
 #include<iostream>
+#include<vector>
+#include<string>
 
 using namespace std;
 
-
+void mostrarMochila(const vector<string>& mochila)
+{
+    cout<<endl<<"contenido de tu mochila"<<endl;
+    
+    if(mochila.empty())
+    {
+        cout<<"la mochila esta vacia"<<endl;
+    }
+    else
+    {
+        for(int i=0;i<mochila.size();i++)
+        {
+            cout<<i+1<<"."<<mochila[i]<<endl;  
+        }
+    }
+}
+bool tieneObjetos(const vector<string>& mochila, string objetobuscado)
+{
+    for(int i=0;i<mochila.size());i++)
+    {
+      if(mochila[i]==objetobuscado)
+      {
+          return true;
+      }
+    }
+    
+}
 int main()
 {  
  vector<string>mimochila;
  mimochila.push_back("cuaderno");
  mimochila.push_back("diccionario");
  mimochila.push_back("estuchera");
- mimochila.push_back("calculadora")
+ mimochila.push_back("calculadora");
+ mostarMochila(mimochila);
+ 
+ string nuevoObjeto;
+ cout<<"Escribi el nombre del nuevo objeto que temdra la mochila"<<endl;
+ getline(cin,nuevoObjeto);
+ mostrarMochila(mimochila);
+ 
+ cout<<"que objeto necesita sacar de la mochila"<<endl;
+ if(tieneObjeto(mimochila,"estuchera"))
+ {
+     cout<<"Estas listo para el examen"<<endl;
+ }
+ else
+ {
+     cout<<"No tienes el objeto, revisa la mochila"<<endl;
+ }
+ return 0;
+} 
+ 
+ 
+ 
+ 
+ 
+ 
