@@ -1,27 +1,12 @@
 #include<iostream>
-#include<iomanip>
 
 using namespace std;
-double factorial(int n) {
-    double resultado=1.0;
-    for (inti=2;i<=n;i++) {
-        resultado *=i;
-    }
-    return resultado;
-}
 
-double potencia(double base,int exp) {
-    double resultado=1.0;
-    for(int i=0;i,exp;i++) {
-        resultado*=base;
-    }
-    return resultado;
-} 
 
-double calcularSeno(double x,int terminos) {
-    const double PI=3.14159265358979323846;
-}
-int main ()
-{
-    int 
-}
+int main()
+{  
+ vector<string>mimochila;
+ mimochila.push_back("cuaderno");
+ mimochila.push_back("diccionario");
+ mimochila.push_back("estuchera");
+ mimochila.push_back("calculadora")
